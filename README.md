@@ -149,3 +149,7 @@ dotnet publish Factory.csproj -c Release -o /tmp/cmdemo1-aisf
 AISF_FST_HOST_PATH=/tmp/cmdemo1-aisf/Cmdemo1.Factory.dll \
   dotnet test <AISoftwareFactory>/AISoftwareFactory3-21.FullSystemTests.GitHubCursorFactory
 ```
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
